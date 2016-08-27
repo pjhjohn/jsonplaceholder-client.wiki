@@ -69,6 +69,7 @@ Transpiler to convert ES6 code into ES5
 ## ESLint
 >  
 Linter for ES6
+>
 | name | version | doc |
 |:----|:-------|:---:|
 | eslint | 3.1.1 | # |
