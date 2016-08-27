@@ -7,11 +7,11 @@ Major features has their description block.
 >  
 | name | version | doc |
 |:----|:-------|:---:|
-| react | 15.2.1  | # |
-| react-dom |15.2.1 | # |
-| react-helmet | 3.1.0  | # |
-| react-inspector | 1.1.0 | # |
-| react-router | 2.6.1 | # | 
+| react | 15.2.1  | [#](https://www.npmjs.com/package/react) |
+| react-dom |15.2.1 | [#](https://www.npmjs.com/package/react-dom) |
+| react-helmet | 3.1.0  | [#](https://www.npmjs.com/package/react-helmet) |
+| react-inspector | 1.1.0 | [#](https://www.npmjs.com/package/react-inspector) |
+| react-router | 2.6.1 | [#](https://github.com/reactjs/react-router) | 
 
 
 ## Redux
